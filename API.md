@@ -136,8 +136,8 @@
 
   * data 
 
-| Name | Data Type     | Description    |
-|---|---|---|---|
+| Name | Data Type | Description |
+|---|---|---|
 | catid |  int  |  category id  | 
 | catname | string  | category name | 
 | image |  string  | category image  | 
@@ -184,12 +184,12 @@
 
    * data 
 
-| Name | Data Type     | Description    |
+| Name | Data Type  | Description |
 |---|---|---|
 | catid |  int  |  child category id  | 
 | catname | string  | child category name | 
 | image |  string  | child category image  | 
-| listorder | int          | list order of child category | 
+| listorder | int   | list order of child category | 
  
 - - -
 

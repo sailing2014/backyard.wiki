@@ -460,7 +460,7 @@
 | Name | Data Type | Value or Limited | Description |
 |---|---|---|---|
 | birthday | string(required)  |  Year should be between 1952 and 2050   | baby birthday.e.g 2015-3-23 | 
-| bloodtype | string(required) | [A|B|AB|O] |  blood type   | 
+| bloodtype | string(required) | A,B,AB,O |  blood type   | 
  * Return Example:
    * success
 

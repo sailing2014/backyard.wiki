@@ -460,7 +460,7 @@
 | Name | Data Type | Value or Limited | Description |
 |---|---|---|---|
 | birthday | string(required)  |  Year should be between 1952 and 2050   | baby birthday.e.g 2015-3-23 | 
-| bloodtype | string(required) | (A|B|AB|O) |  blood type   | 
+| bloodtype | string(required) | [A|B|AB|O] |  blood type   | 
  * Return Example:
    * success
 
@@ -597,7 +597,7 @@
 
   * data 
 
-    | Name | Data Type     | Description    |
+| Name | Data Type     | Description    |
 |---|---|---|
 | id |  int  |  content id  |
 | hits |  int  |  visitors number of this content |
@@ -710,7 +710,7 @@
 
 ### 2.Href ###
 ---
-#### 2.1 grow (&c=grow&a=index) 成长贴士####
+#### 2.1 grow (&c=grow&a=index) 成长贴士
 
  * Notes: grow href.
  * Path: $BASE_URI&c=grow&a=index&uid=10000034&entity_id=96&token=sess::x
@@ -723,7 +723,7 @@
 | entity_id| int | baby id | 
 | token| string | user login token|
 
-#### 2.2 supply (&c=supply&a=index) 育儿知识####
+#### 2.2 supply (&c=supply&a=index) 育儿知识
 
  * Notes: supply href.
  * Path: $BASE_URI&c=supply&a=index&uid=10000034&entity_id=96&token=sess::ssx
@@ -736,7 +736,7 @@
 | entity_id| int | baby id | 
 | token| string | user login token|
 
-#### 2.3 recipe(&c=recipe&a=index) 营养膳食####
+#### 2.3 recipe(&c=recipe&a=index) 营养膳食
 
  * Notes: recipe href.
  * Path: $BASE_URI&c=recipe&a=index&uid=10000034&entity_id=96&token=sess::ss

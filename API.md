@@ -18,33 +18,33 @@
  
  * Base URI
  
-    | ENV | Base URI | Comment |
+| ENV | Base URI | Comment |
 |---|---|---|
 |  Product  |  [http://x.x1.com/v1/helper/api.php?c=helper]()  |   | 
 |  Test  |  [http://test.x.x1.com/v1/helper/api.php?c=helper]()  |   | 
 |  Dev  |  [http://dev.x.x1.com/v1/helper/api.php?c=helper]()  |  Only for developing team  | 
  
 
- * Change Log
-  * 1. 2015/10/08 Add vaccinetime param in getList API
-  * 2. 2015/12/17 Add getAdvert API
-  * 3. 2015/12/17 Add grow,supply,and recipe href
-  * 4. 2015/12/28 Modify Pro Admin URI (http--> https,v1/helper/index.php-->v1/helper/yard/index.php)
-  * 5. 2015/12/32 Modify Test & DEV Admin URI (http--> https,v1/helper/index.php-->v1/helper/yard/index.php)
+* Change Log
+   * 1. 2015/10/08 Add vaccinetime param in getList API
+   * 2. 2015/12/17 Add getAdvert API
+   * 3. 2015/12/17 Add grow,supply,and recipe href
+   * 4. 2015/12/28 Modify Pro Admin URI (http--> https,v1/helper/index.php-->v1/helper/yard/index.php)
+   * 5. 2015/12/32 Modify Test & DEV Admin URI (http--> https,v1/helper/index.php-->v1/helper/yard/index.php)
 - - -
 
 #### Return Data Format ####
 
  * Format 
 
-    | Object | Field | Type | Required | Value |
+| Object | Field | Type | Required | Value |
 |---|---|---|---|---|
 |  status  |  code           |  int        |   Y   |  Return code.See API code message spec.  | 
 |             |  message     |  string   |   Y   |  Return message  | 
 |  data    |  ${object}     |  object   |   -   |  Return data. See the following API return spec.  | 
 
  * Example
-    ~~~
+``` 
 {
     "status": {
         "code": int,
@@ -52,7 +52,7 @@
     },
    "data":  ...
 }
-~~~
+```
 
 - - -
 
@@ -69,13 +69,13 @@
 
 | Name | Data Type | Value or Limited | Description  |
 | --- | --- | --- | --- |
-|uid     |int          |  -  |This parameter is required if air cleaner catalog need to be returned. |
+|uid     |int |  -  |This parameter is required if air cleaner catalog need to be returned. |
 |device_type| int | -| device type. Default is 172 which means air cleaner.|
 
 * Return example:
   * success
 
-    ~~~
+```
 {
     "status": {
         "code": 200,
@@ -132,16 +132,16 @@
         }
     ]
 }
-~~~
+```
 
   * data 
 
-    | Name | Data Type     | Description    |
+| Name | Data Type     | Description    |
 |---|---|---|---|
 | catid |  int  |  category id  | 
 | catname | string  | category name | 
 | image |  string  | category image  | 
-| listorder | int          | list order of category | 
+| listorder | int | list order of category | 
 
 - - -
 
@@ -152,14 +152,14 @@
  * Method: GET
  * Parameters:
 
-    | Name | Data Type | Value or Limited | Description |
+| Name | Data Type | Value or Limited | Description |
 |---|---|---|---|
 | catid | int(required)  |   -   | parent catid | 
 
  * Return example:
    * success
 
-    ~~~
+```
 {
     "status": {
         "code": 200,
@@ -180,11 +180,11 @@
         }
     ]
 }
-~~~
+```
 
    * data 
 
-    | Name | Data Type     | Description    |
+| Name | Data Type     | Description    |
 |---|---|---|
 | catid |  int  |  child category id  | 
 | catname | string  | child category name | 
@@ -200,7 +200,7 @@
  * Method: GET
  * Parameters:
 
-    | Name | Data Type | Value or Limited | Description |
+| Name | Data Type | Value or Limited | Description |
 |---|---|---|---|
 | catid | int(required)  |   -   | category id or child category id | 
 | page | int  | -  |   | 
@@ -212,7 +212,7 @@
  * Return Example:
    * success
 
-    ~~~
+```
 {
     "status": {
         "code": 200,
@@ -309,11 +309,11 @@
         }
     ]
 }
-~~~
+```
 
   * data 
 
-    | Name | Data Type     | Description    |
+| Name | Data Type     | Description    |
 |---|---|---|
 | id |  int  |  content id  | 
 | catid | int             | category id | 
@@ -345,12 +345,12 @@
  * Method: GET
  * Parameters:
 
-    | Name | Data Type | Value or Limited | Description |
+| Name | Data Type | Value or Limited | Description |
 |---|---|---|---|
 | id  |  int   |   -   |   content id  | 
 
  * Return Example:
-    ~~~
+```
 {
     "status": {
         "code": 200,
@@ -376,11 +376,11 @@
         "tag":null
     }
 }
-~~~
+```
 
   * data 
 
-    | Name | Data Type     | Description    |
+| Name | Data Type     | Description    |
 |---|---|---|
 | id |  int  |  content id  | 
 | catid | int             | category id | 
@@ -410,7 +410,7 @@
  * Method: GET
  * Parameters:
 
-    | Name | Data Type | Value or Limited | Description |
+| Name | Data Type | Value or Limited | Description |
 |---|---|---|---|
 | kw |  string (required)   |   -   |   keywords  | 
 | page |  int   |   -   |  default is 1  | 
@@ -418,7 +418,7 @@
 
  * Return Example:
 
-    ~~~
+```
 {
  {
     "status": {
@@ -446,7 +446,7 @@
         }
     ]
 }
-~~~
+```
 
 - - -
 
@@ -457,14 +457,14 @@
  * Method: GET
  * Parameters:
 
-    | Name | Data Type | Value or Limited | Description |
+| Name | Data Type | Value or Limited | Description |
 |---|---|---|---|
 | birthday | string(required)  |  Year should be between 1952 and 2050   | baby birthday.e.g 2015-3-23 | 
 | bloodtype | string(required) | (A|B|AB|O) |  blood type   | 
  * Return Example:
    * success
 
-    ~~~
+```
 {
     "status": {
         "code": 200,
@@ -536,11 +536,11 @@
         }
     }
 }
-~~~
+```
 
   * data 
 
-    | Name | Data Type     | Description    |
+| Name | Data Type     | Description    |
 |---|---|---|
 | id |  int  |  content id  | 
 | catid | int             | category id | 
@@ -575,14 +575,14 @@
  * Method: GET
  * Parameters:
 
-    | Name | Data Type | Value or Limited | Description |
+| Name | Data Type | Value or Limited | Description |
 |---|---|---|---|
 | id | int(required)  |  -   | content id | 
 
  * Return Example:
    * success
 
-    ~~~
+```
 {
     "status": {
         "code": 200,
@@ -593,7 +593,7 @@
         "hits": 670
     }
 }
-~~~
+```
 
   * data 
 
@@ -614,7 +614,7 @@
  * Return Example:
    * success
 
-    ~~~
+```
 {
     "status": {
         "code": 200,
@@ -655,11 +655,11 @@
         }
     ]
 }
-~~~
+```
 
   * data 
 
-    | Name | Data Type     | Description    |
+| Name | Data Type     | Description    |
 |---|---|---|
 | id |  int  |  content id  | 
 | catid | int             | category id | 
@@ -713,7 +713,7 @@
 #### 2.1 grow (&c=grow&a=index) 成长贴士####
 
  * Notes: grow href.
- * Path: $BASE_URI&c=grow&a=index&uid=10000034&entity_id=96&token=sess::3eb16f771fd0c8bd606dbce436fa11bf
+ * Path: $BASE_URI&c=grow&a=index&uid=10000034&entity_id=96&token=sess::x
  * Method: GET
  * Parameters:
 
@@ -726,7 +726,7 @@
 #### 2.2 supply (&c=supply&a=index) 育儿知识####
 
  * Notes: supply href.
- * Path: $BASE_URI&c=supply&a=index&uid=10000034&entity_id=96&token=sess::3eb16f771fd0c8bd606dbce436fa11bf
+ * Path: $BASE_URI&c=supply&a=index&uid=10000034&entity_id=96&token=sess::ssx
  * Method: GET
  * Parameters:
 
@@ -739,8 +739,7 @@
 #### 2.3 recipe(&c=recipe&a=index) 营养膳食####
 
  * Notes: recipe href.
- * Path: $BASE_URI&c=recipe&a=index&uid=10000034&entity_id=96&token=sess::3eb16f771fd0c8bd606dbce436fa11bf
- * Method: GET
+ * Path: $BASE_URI&c=recipe&a=index&uid=10000034&entity_id=96&token=sess::ss
  * Parameters:
 
 | Name | Data Type     | Description    |
